@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "WorkSpace Manager",
+    "slug": "workspace-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#667eea"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.alphabank.workspacemanager"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#667eea"
+      },
+      "package": "com.alphabank.workspacemanager"
+    },
+    "web": {},
+    "scheme": "workspacemanager"
+  }
+}
