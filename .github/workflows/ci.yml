@@ -29,6 +29,9 @@ jobs:
       - name: Comprobar tipos
         run: npx tsc --noEmit
 
+      - name: Pasar las pruebas
+        run: npm test
+
       - name: Generar el paquete de Android
         run: npx expo export --platform android
 
